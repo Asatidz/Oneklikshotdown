@@ -1,0 +1,23 @@
+MEMBANGUN APK LANGSUNG DARI HP (TANPA ANDROID STUDIO)
+
+Cara ini memakai GitHub Actions. Kamu perlu akun GitHub dan koneksi internet.
+
+1. Buka github.com melalui browser HP dan masuk/daftar akun.
+2. Buat repository baru, misalnya OneClickShutdown.
+3. Ekstrak ZIP proyek ini jika tersedia fitur ekstrak di HP.
+4. Unggah semua isi folder proyek ke repository GitHub, termasuk folder
+   .github/workflows/build-apk.yml. Pastikan file workflow ikut terunggah.
+5. Buka tab Actions pada repository.
+6. Pilih workflow "Build Android APK", lalu tekan "Run workflow".
+7. Tunggu sampai proses selesai dengan tanda centang hijau.
+8. Buka hasil run tersebut, cari bagian Artifacts, lalu unduh
+   OneClickShutdown-debug.
+9. Ekstrak file artifact ZIP dan instal app-debug.apk di HP.
+
+CATATAN:
+- GitHub Actions membangun APK di server online, bukan di HP.
+- Kamu tetap perlu mengunggah source project satu kali.
+- APK debug bukan aplikasi Play Store dan Android mungkin meminta izin
+  instalasi dari sumber tersebut.
+- Aplikasi hanya membuka menu daya Android; pengguna memilih Matikan daya
+  secara manual.
